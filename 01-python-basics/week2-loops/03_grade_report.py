@@ -5,6 +5,14 @@ def main():
         print(f'{name}: {grades[name]} -> {score_finder(grades[name])}')
     print(f'Average: {avg_finder()}')
     print(f'Failed: {f_finder()}')
+    print(f'B or above: {count_b_or_above()}')
+
+def count_b_or_above():
+    countb = 0
+    for name in grades:
+        if score_finder(grades[name]) == "A" or score_finder(grades[name]) == "B":
+            countb += 1
+    return countb
 
 
 def avg_finder():
@@ -29,5 +37,7 @@ def score_finder(score):
         return "C"
     else:
         return "F"
+
+    
 
 main()
