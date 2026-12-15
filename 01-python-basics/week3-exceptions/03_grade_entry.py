@@ -31,8 +31,14 @@ def avg_finder():
     sum_avg = 0
     for name in grades:
         sum_avg += grades[name] 
-    return sum_avg / len(grades)
 
+    if len(grades) >= 1: #if grades = same thing
+        return sum_avg / len(grades)
+    else:
+        print("No grades entered.")
+        return None
+
+      
 grades = {}
 while True:
     name = input("name: ").strip()
@@ -46,4 +52,6 @@ for name in grades:
     print(f'{name}: {grades[name]} -> {score_finder(grades[name])}')
 
 test = avg_finder()
-print(f'average: {test}')
+if test is not None:
+    print(f'average: {test}')
+ 
