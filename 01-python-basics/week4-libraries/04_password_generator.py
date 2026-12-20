@@ -22,7 +22,7 @@ def generate_password(length):
     password = ""
 
     for _ in range(length):
-        password += random.choice(karakterler)
+        password += random.choice(characters)
 
     return password
 
